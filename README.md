@@ -1,0 +1,1 @@
+https://public.roboflow.com/object-detection/american-sign-language-letters/1 (Link Dataset)
